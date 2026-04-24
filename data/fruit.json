@@ -1,0 +1,18 @@
+[
+  {
+    "id":1,
+    "name":"uzum",
+    "color":"yashil"
+  }, 
+
+  {
+    "id":2 ,
+    "name":"olma",
+    "color":"sarriq"
+  },
+  {
+    "id":3,
+    "name":"nok",
+    "color":"sariq"
+  }
+]

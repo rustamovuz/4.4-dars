@@ -1,0 +1,12 @@
+[
+      {
+    "id":1,
+    "name":"Mers",
+    "price": 100
+  } , 
+    {
+    "id":2,
+    "name":"Nissan",
+    "price":200
+  }
+]
